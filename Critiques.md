@@ -1,4 +1,4 @@
-Each week, your critique partner will fill out a critique:
+Each week, your critique partner will provide a critique:
 
    + November 11
    + November 8
