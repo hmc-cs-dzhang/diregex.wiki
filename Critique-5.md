@@ -1,1 +1,3 @@
-_replace this text with critique_
+Critique by: _replace with your name_
+
+_replace with critique_
