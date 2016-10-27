@@ -1,4 +1,4 @@
-Each week, your critique partner will provide a critique:
+Critics: use the links below to leave your critique. **Be sure to read this week's [[notebook entry|Notebook]] first.**
 
    + [[November 1|Critique-1]]
    + [[November 8|Critique-2]]
