@@ -264,7 +264,7 @@ It should answer the following questions.
 This overview is a chance to reflect and get feedback on the important design
 and implementation decisions you've made so far. 
 
-Place your overview in the appropriate [document][DesignAndImplementation].
+Place your overview in the appropriate [[wiki page|Design-and-Implementation].
 It should address the following topics:
 
 **Language design.** Give a high-level overview of your language. Be
@@ -287,6 +287,16 @@ original design*:
     does your project provide?
 -   Are there any other DSLs for this domain? If so, what are they, and
     how does your language compare to these other languages?
+
+**Example computations:** Describe some example computations in your DSL. These computations should
+    describe what happens when a specific program in your DSL executes. Note
+    that you *shouldn't* describe the syntax of the program. Rather you should
+    describe some canonical examples that help someone else understand the kinds
+    of things that your DSL will eventually be able to do. 
+
+_Note:_ You can describe the computations in the wiki page for language design 
+itself, or put them in  separate files (e.g., as code in the repository), with 
+links from the design page to the files. 
 
 **Language implementation.** Give a high-level overview of the implementation
 decisions you've made, including:
