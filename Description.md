@@ -322,7 +322,8 @@ prototypes in class this coming week.
 *Sunday, November 20 @ 11:59pm Pacific. (10%)*
 
 Provide some analysis of the work you've done so far. Place your evaluation in
-the file `documents/evaluation.md`. Be sure to address the following issues:
+the appropriate [[wiki page|Preliminary-evaluation]]. 
+Be sure to address the following issues:
 
 -   Describe what you've done to evaluate your design. Have you tried it out
     on potential users? If so, what did you ask the users to do?
@@ -448,7 +449,7 @@ particular:
 -   If you worked as a pair, describe how you have divided your labor and
     whether that division has worked well.
 
-Place your writeup in the appropriate [document][Final].
+Place your writeup in the appropriate [[wiki page|Final-writeup]].
 
 ## Demo / Presentation 
 
