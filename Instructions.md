@@ -1,11 +1,6 @@
 
 [CS111-projects]: https://github.com/hmc-cs111-fall2016/hmc-cs111-fall2016.github.io/wiki/Project-links
 
-[Description]: documents/description.md
-[Plan]: documents/plan.md
-[DesignAndImplementation]: documents/design_and_implementation.md
-[Final]: documents/final.md
-
 # DSL projects
 
 ## Overview
