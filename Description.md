@@ -144,63 +144,6 @@ To add your critique partners and Prof. Ben to your repository:
    1. Your collaborators should receive an email invitation. Once they accept
    the invitation, they should be able to edit the wiki.
 
-## Project description and plan 
-*Sunday, October 30 @ 11:59pm Pacific. (5%)*
-
-This document is for you to collect and clearly convey the goals of your project
-and to convey how you plan to design, implement, and evaluate your DSL.
-
-Place your **project description** in the appropriate 
-[document][Description]. It should address the following issues.
-
-**Motivation:** Why is this project useful or interesting, what problem are you trying to
-    address, and why is a DSL an appropriate solution?
-
-**Language domain:** What is the domain that this language addresses, and why is the domain useful? 
-    Who will benefit from this language? Are there any other DSLs for this 
-    domain? If so, what are they, and how might they influence your language
-    design and implementation?
-
-**Language design:** If you had to capture your DSL's *design* in one sentence, what would it be?
-    What constitutes a program in your language? What happens when a program
-    runs? What kinds of input might a program take, and what kinds of output
-    might it produce? Are there data or control structures that you know will be
-    useful? What kinds of things might go wrong in a program in this domain 
-    (e.g., syntax errors, compile-time errors, run-time errors)? How might you
-    design your language to prevent such errors or to clearly communicate the
-    results of errors to the user?
-
-_Note:_ You can describe the computations in the `description.md` file, or put them in 
-separate files. Just be clear about where they are and what they mean.
-
-**Example computations:** Describe some example computations in your DSL. These computations should
-    describe what happens when a specific program in your DSL executes. Note
-    that you *shouldn't* describe the syntax of the program. Rather you should
-    describe some canonical examples that help someone else understand the kinds
-    of things that your DSL will eventually be able to do. 
-
-Place your **project plan** in the appropriate 
-[document][Plan]. It should answer the following questions.
-
-**Language evaluation:** How will you know that your language has accomplished its goals? What
-    tools, techniques, or measurements will you use to evaluate your language
-    *design*? What tools or practices will you use to ensure that your language
-    *implementation* is of high quality?
-
-**Implementation plan:** How much time do you think you'll need for the various components of your language 
-    (e.g., finding a host language, implementing the semantics, the parser, 
-    tools, etc)? Provide a brief schedule (e.g., with a deliverable every week) 
-    for your project.
-
-**Contingency plan:** What obstacles (technical and logistical) might you
-    encounter while working on your project? How will you look out for them,
-    overcome them, or work around them?
-
-**Teamwork plan:** If you are working in a team, how do you plan to
-    divide the labor? *Note: Each team member must work on every aspect
-    of the project, including design, implementation, evaluation, and
-    documentation.*
-    
 ## Critiques 
 *Every Tuesday @ 11:59pm Pacific, starting Tuesday, November 1. (10%)*
 
@@ -266,6 +209,54 @@ pages in your project repository, so that each member of the team has their own
 notebook. You should rename the wiki pages, to make it clear whose notebook is
 whose.)_
 
+## Project description and plan 
+*Sunday, October 30 @ 11:59pm Pacific. (5%)*
+
+This document is for you to collect and clearly convey the goals of your project
+and to convey how you plan to design, implement, and evaluate your DSL.
+
+Place your **project description** in the [[appropriate page|Project-Description]]
+on the wiki. It should address the following issues.
+
+**Motivation:** Why is this project useful or interesting, what problem are you trying to
+    address, and why is a DSL an appropriate solution?
+
+**Language domain:** What is the domain that this language addresses, and why is the domain useful? 
+    Who will benefit from this language? Are there any other DSLs for this 
+    domain? If so, what are they, and how might they influence your language
+    design and implementation?
+
+**Language design:** If you had to capture your DSL's *design* in one sentence, what would it be?
+    What constitutes a program in your language? What happens when a program
+    runs? What kinds of input might a program take, and what kinds of output
+    might it produce? Are there data or control structures that you know will be
+    useful? What kinds of things might go wrong in a program in this domain 
+    (e.g., syntax errors, compile-time errors, run-time errors)? How might you
+    design your language to prevent such errors or to clearly communicate the
+    results of errors to the user?
+
+Place your **project plan** in the [[appropriate page|Project-Plan]] on the wiki.
+It should answer the following questions.
+
+**Language evaluation:** How will you know that your language has accomplished its goals? What
+    tools, techniques, or measurements will you use to evaluate your language
+    *design*? What tools or practices will you use to ensure that your language
+    *implementation* is of high quality?
+
+**Implementation plan:** How much time do you think you'll need for the various components of your language 
+    (e.g., finding a host language, implementing the semantics, the parser, 
+    tools, etc)? Provide a brief schedule (e.g., with a deliverable every week) 
+    for your project.
+
+**Contingency plan:** What obstacles (technical and logistical) might you
+    encounter while working on your project? How will you look out for them,
+    overcome them, or work around them?
+
+**Teamwork plan:** If you are working in a team, how do you plan to
+    divide the labor? *Note: Each team member must work on every aspect
+    of the project, including design, implementation, evaluation, and
+    documentation.*
+    
 ## Language design and implementation overview 
 
 *Sunday, November 6 @ 11:59pm Pacific. (10%)*
