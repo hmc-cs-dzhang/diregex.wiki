@@ -44,12 +44,10 @@ after this section. The percentages next to each milestone is how much of the
 total project each milestone is worth.
 
   - [Project repositories](#user-content-project-repositories) (5%) Sunday,  October 30 @ 11:59pm Pacific.
-  
   - [Critiques](#user-content-critiques) (10%) Every Tuesday @ 11:59pm Pacific,
       starting Tuesday, November 1.
   - [Design notebook](#user-content-design-notebook) (10%) Every Sunday @ 11:59pm Pacific,
       starting Sunday, November 6.
-
   - [Project description and plan](#user-content-project-description-and-plan) (5%) Sunday, October 30 @ 11:59pm Pacific.
   - [Language design and implementation overview](#user-content-language-design-and-implementation-overview) (10%) Sunday, 
     November 6 @ 11:59pm Pacific.
@@ -59,25 +57,41 @@ total project each milestone is worth.
     Pacific.
   - [Final write-up](#user-content-final-write-up) (15%) Friday, December 9 @ 11:59pm
     Pacific.
-
   - [Demo / Presentation](#user-content-demo--presentation) (10%) Wednesday, December 14, 2–5pm Pacific.
 
 ## Design notebook 
 *Every Sunday @ 11:59pm Pacific, starting Sunday, November 6. (10%)*
 
-Everyone will keep an _individual_ design notebook. This notebook documents
-your design process over the course of the project: important design decisions,
+Everyone will keep an _individual_ design notebook. The notebook serves three 
+purposes:
+   + It's the main way that you communicate with your critique partners. Each
+   week, your partner will read your notebook entry before writing their
+   critique.
+   + The notebook is a place for you to organize your thoughts and think about
+   the big-picture vision for the project.
+   + The notebook also serves as a worklog, recording how much time you spent and how
+much progress you made in a given week. The expectation is that each person will
+spend about nine hours a week on their project (including 2½ hours of in-class
+studio and critique time).
+
+
+Your notebook should document your design process over the course of the project: 
+important design decisions,
 changes to previous decisions, open questions, exciting milestones, preliminary
 results, etc. Feel free to include images (e.g., a sketch of the design or a
 screenshot of a running program), links to code, and any other resources that
 you think will help clearly convey your design process. 
 
-The notebook also serves as a worklog, recording how much time you spent and how
-much progress you made in a given week. The expectation is that each person will
-spend at least nine hours a week on their project (including studio time).
-
 The entry for each week should address the following questions:
 
+  - How did the most recent critique help the project?
+  [below][#critiques])
+    - How, specifically, did the feedback help improve the project?
+    - Did the feedback point out or offer something you hadn't considered? Did it
+    help you make a design decision? Was it helpful in addressing the most
+    pressing issues in your project?
+    - How will you incorporate the feedback into your work? Will you change
+    something about the design, implementation, or evaluation as a result?
   - What is the most pressing issue for your project? What design decision do
     you need to make, what implementation issue are you trying to solve, or how
     are you evaluating your design and implementation?
@@ -86,50 +100,31 @@ The entry for each week should address the following questions:
   - How much time did you spend on the project this week? If you're working in a
     team, how did you share the labor?
 
-After the critique, you'll start your entry for the subsequent week 
-with a summary and reflection of the critiques 
-([see below](#critiques) for more details).
+Be sure to update the notebook each week before Sunday at 11:59pm. A thoughtful, 
+clear entry each week is good for your project, good for your grade, and 
+provides excellent material for your critique partners and your final 
+deliverables.  
 
-To get started, [fork the notebook][notebook-fork] to your personal repository.
-Be sure to update the notebook each week before Sunday at 11:59pm and commit to
-the repository. A thoughtful, clear entry each week is good for your project,
-good for your grade, and provides excellent material for your critique partners
-and your final deliverables.
+_(Note: if you're working in a team, you'll need to duplicate the notebook wiki
+pages in your project repository, so that each member of the team has their own
+notebook. You should rename the wiki pages, to make it clear whose notebook is
+whose.)_
 
 ## Critiques 
 *Every Tuesday @ 11:59pm Pacific, starting Tuesday, November 1. (10%)*
 
-### Your role as critic
-
-Each week, each person will critique another project in their group. I will
+Each week, you will critique a project in your critique group. I will
 often post critique prompts, and the project you're critiquing may also have
 some questions they'd like your help with. 
 _Note: We will often use Monday's class to get started on critiques._
 
 Your job as a critic is to help make the project as good as it can be. Is there
-a blind spot that the developer(s) missed? Do you know of a related language? Do
+a blind spot that the designer(s) missed? Do you know of a related language? Do
 you know something about the domain? Can you think of good ways to evaluate the
 language? Are the users of the language being served by the current design and
 implementation?
 
-Provide your critique in the appropriate file in the other project's repository.
-
----
-
-### Your role as project owner
-
-In your notebook, you will also address the critiques of your own project. Each
-week, you should include a *summary* and a *reflection* of the critique from
-the previous week. The summary provides a high-level description of the feedback
-and help your critic(s) provided. The reflection should answer questions such
-as:
-
-   - How, specifically, did the feedback help improve the project?
-   - Did the feedback point out or offer something you hadn't considered? Did it
-     help you make a design decision? Was it helpful in addressing the most
-     pressing issues in your project?
-   - How will you incorporate the feedback into your work? Will you change
-     something about the design, implementation, or evaluation as a result?
+Provide your critique on the appropriate page in the other project's wiki.
 
 ## Project repositories 
 *Create these by Sunday, October 30 @ 11:59pm Pacific. (5%)*
