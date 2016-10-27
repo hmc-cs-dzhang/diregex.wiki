@@ -264,7 +264,7 @@ It should answer the following questions.
 This overview is a chance to reflect and get feedback on the important design
 and implementation decisions you've made so far. 
 
-Place your overview in the appropriate [[wiki page|Design-and-Implementation].
+Place your overview in the appropriate [[wiki page|Design-and-Implementation]].
 It should address the following topics:
 
 **Language design.** Give a high-level overview of your language. Be
