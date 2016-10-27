@@ -106,7 +106,8 @@ git clone https://github.com/<username>/<repo>.wiki.git
 ```
 
 Next, edit the wiki to remove the default home page, then commit that change
-to your GitHub wiki:
+to your GitHub wiki. Here are the commands to do so on a Unix-like machine 
+(including Macs):
 
 ```
 cd <repo>.wiki/
