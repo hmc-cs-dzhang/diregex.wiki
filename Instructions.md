@@ -25,7 +25,7 @@ you can work in larger teams, but talk to me first. Over time, I've discovered
 that it's best if the collaboration is driven by shared interest in a specific 
 project, rather than by a general desire to work together on something.
 
-Groups of projects will also act as teams. Each group will critique and provide 
+[[Groups of projects|Critique-groups]] will also act as teams. Each group will critique and provide 
 feedback for the other projects in the group. I'll assign these groups after
 everyone has settled on their project.
 
