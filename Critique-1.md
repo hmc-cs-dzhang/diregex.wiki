@@ -1,6 +1,6 @@
 Critique by: Sophia Sun
 
-_Daniel's project:_
+#Daniel's project:
 
 A command line tool that extends reg ex to match directories
 * With reg ex, you can only match path name, but Daniel is creating a DSL that will allow users to specify a file, its parent/sibling/child directories/files
@@ -10,7 +10,7 @@ This DSL will be very useful for:
 * People who have a lot of files and want a quick and efficient way to 1) look for files that match specific criteria and 2) perform actions on such files, such as all moving them to a different directory move the
 
 
-_Current status on design:_ 
+#Current status on design:
 
 * Language with recommended (but not enforced) indenting could offer good flexibility
 * Python has good libraries for implementing reg ex 
@@ -34,7 +34,7 @@ Another idea (can't represent properly because dashes / minus signs mean bullet 
 > ---- Reflection 1
 
 
-_Similarities and differences between projects:_
+#Similarities and differences between projects:
 
 Matthew and Sophia: 
 
@@ -57,7 +57,7 @@ Language Design vs Systems Design:
 * Sophia: Based on feedback from previous critique partners, Sophia is including more for language design.
 * She wants the user to be able to specify certain sections of the song that will be treated like states. This mimics the structure of music that users may want to specify; a lot of pop music includes a couple verses and also a chorus and bridge. 
 
-_Daniel's plan for incrementally building DSL_ 
+#Daniel's plan for incrementally building DSL
 
 After 2 weeks: 
 * Have a working algorithm that can match variables in a directory with sibling and children relations. 
@@ -73,7 +73,7 @@ After 1 week:
 * Expand the syntax to allow users to make more powerful searches, like descendant or ancestor, or searching in files (depending on which I find most important). 
 * Add commands like cp or mv, much like how find as the --exec option.
 
-Evaluating the language:
+#Evaluating the language:
 
 * Ask user base for feedback 
 * Be able to search for directories in a reasonable amount of time (this is a concern because directories are in a tree-like structure, and searching through all of them could be very time expensive
