@@ -5,8 +5,8 @@ Daniel's project:
 * A command line tool that extends reg ex to match directories
 ** With reg ex, you can only match path name, but Daniel is creating a DSL that will allow users to specify a file, its parent/sibling/child directories/files
 * This DSL will be very useful for:
-** Grutors, who want to find files/submissions that match the structure of an assignment/package
-** People who have a lot of files and want a quick and efficient way to 1) look for files that match specific criteria and 2) perform actions on such files, such as all moving them to a different directory move the
+..* Grutors, who want to find files/submissions that match the structure of an assignment/package
+..* People who have a lot of files and want a quick and efficient way to 1) look for files that match specific criteria and 2) perform actions on such files, such as all moving them to a different directory move the
 
 
 Current status on design:
@@ -15,17 +15,18 @@ Current status on design:
 * Converting tree into reg ex might be unreadable
 * We discussed having the syntax look something like this:
 ** Home* / Assignment* / x = WriteUps / Reflection 1    would find all the folders called "WriteUps" that are in directories Home* and Assignment* and have child directories/files called Reflection 1. However, a problem with this is that it is difficult to specify sibling directories. 
+
 ** Another idea: 
 
-> - Home*
+- Home*
 
-> -- Assignment*
+- - Assignment*
 
-> --- Code
+- - - Code
 
-> --- x = WriteUps
+- - - x = WriteUps
 
-> ---- Reflection 1
+- - - - Reflection 1
 
 
 Similarities and differences between projects:
