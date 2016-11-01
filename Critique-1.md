@@ -18,9 +18,13 @@ Current status on design:
 ** Another idea: 
 
 > Home*
+
 >    Assignment*
+
 >      Code
+
 >      x = WriteUps
+
 >         Reflection 1
 
 
@@ -36,7 +40,7 @@ Similarities and differences between projects:
 ** Daniel: interpreted
 ** Matthew: interpreted
 
-* Language Design vs Systems Design
+Language Design vs Systems Design
 ** Daniel: Heavy systems design component
 ** Matthew: Heavy systems design component
 *** However, we were brainstorming ideas to lesson the burden of the systems design component. Matthew is interested in allowing the user to specify different styles of music. It would be really difficult for Matthew's code to include an algorithm that outputs different patterns based on the "style" of music, especially because Matthew would then have to account for all the possible "styles" of music that the user can select (unless he uses GUIs and thus provides all the possible options that the user can select). 
@@ -44,12 +48,14 @@ Similarities and differences between projects:
 ** Sophia: Based on feedback from previous critique partners, Sophia is including more for language design.
 *** She wants the user to be able to specify certain sections of the song that will be treated like states. This mimics the structure of music that users may want to specify; a lot of pop music includes a couple verses and also a chorus and bridge. 
 
+Daniel's plan for incrementally building DSL:
 
-* Daniel's plan for incrementally building DSL:
-** Get DSL to match directories
-** Get DSL to find all the directories/files that match a certain query, and be able to perform actions on them 
 
-* Evaluating the language
-** Ask user base for feedback 
-** Be able to search for directories in a reasonable amount of time (this is a concern because directories are in a tree-like structure, and searching through all of them could be very time expensive
+* Get DSL to match directories
+* Get DSL to find all the directories/files that match a certain query, and be able to perform actions on them 
+
+
+Evaluating the language
+* Ask user base for feedback 
+* Be able to search for directories in a reasonable amount of time (this is a concern because directories are in a tree-like structure, and searching through all of them could be very time expensive
 
