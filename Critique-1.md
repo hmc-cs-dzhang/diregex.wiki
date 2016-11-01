@@ -17,20 +17,21 @@ Current status on design:
 ** Home* / Assignment* / x = WriteUps / Reflection 1    would find all the folders called "WriteUps" that are in directories Home* and Assignment* and have child directories/files called Reflection 1. However, a problem with this is that it is difficult to specify sibling directories. 
 ** Another idea: 
 
-> Home*
+> - Home*
 
->    Assignment*
+> -- Assignment*
 
->      Code
+> --- Code
 
->      x = WriteUps
+> --- x = WriteUps
 
->         Reflection 1
+> ---- Reflection 1
 
 
 Similarities and differences between projects:
 
 * Matthew and Sophia: 
+
 ** Both of our DSLs allow flexibility in how much the user specifies, and we have default values or randomly generated values for the values that the user does not specify
 ** We are both using LilyPond (Matthew is using LilyPond + Python + the Abjad library, Sophia is using LilyPond + Java + and a Java library that will automatically take a txt file and use it as input for LilyPond) 
 ** However, Matthew has writing an external DSL, and Sophia is writing an internal DSL.
@@ -50,12 +51,22 @@ Language Design vs Systems Design
 
 Daniel's plan for incrementally building DSL:
 
+* After 2 weeks: 
+** Have a working algorithm that can match variables in a directory with sibling and children relations. 
+** Store the pattern with an easy-to-work-with representation.
 
-* Get DSL to match directories
-* Get DSL to find all the directories/files that match a certain query, and be able to perform actions on them 
+* After 1 week: 
+** Work on the syntax and parser. 
+** Have a minimum viable product that can parse a string into a pattern and return matching directories. 
+** Create tests while developing the language 
+** Explore how the language works on different operating systems, since they might structure their files differently.
 
+* After 1 week:
+** Expand the syntax to allow users to make more powerful searches, like descendant or ancestor, or searching in files (depending on which I find most important). 
+** Add commands like cp or mv, much like how find as the --exec option.
 
-Evaluating the language
+Evaluating the language:
+
 * Ask user base for feedback 
 * Be able to search for directories in a reasonable amount of time (this is a concern because directories are in a tree-like structure, and searching through all of them could be very time expensive
 
