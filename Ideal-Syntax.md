@@ -1,5 +1,3 @@
-# Ideal Syntax #
-
 _This page contains my present ideal syntax for Diregex (subject to  change)_
 
 Here are examples of the syntax, using the following directory structure:
