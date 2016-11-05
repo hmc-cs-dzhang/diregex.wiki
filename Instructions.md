@@ -21,11 +21,11 @@ class can also provide guidance for designing / choosing a good project.
 ## Teamwork
 
 You may work either by yourself or with one other person. In some circumstances,
-you can work in larger teams, but talk to me first. Over time, I've discovered 
-that it's best if the collaboration is driven by shared interest in a specific 
+you can work in larger teams, but talk to me first. Over time, I've discovered
+that it's best if the collaboration is driven by shared interest in a specific
 project, rather than by a general desire to work together on something.
 
-[[Groups of projects|Critique-groups]] will also act as teams. Each group will critique and provide 
+[[Groups of projects|Critique-groups]] will also act as teams. Each group will critique and provide
 feedback for the other projects in the group. I'll assign these groups after
 everyone has settled on their project.
 
@@ -44,7 +44,7 @@ total project each milestone is worth.
   - [Design notebook](#user-content-design-notebook) (10%) Every Sunday @ 11:59pm Pacific,
       starting Sunday, November 6.
   - [Project description and plan](#user-content-project-description-and-plan) (5%) Sunday, October 30 @ 11:59pm Pacific.
-  - [Language design and implementation overview](#user-content-language-design-and-implementation-overview) (10%) Sunday, 
+  - [Language design and implementation overview](#user-content-language-design-and-implementation-overview) (10%) Sunday,
     November 6 @ 11:59pm Pacific.
   - [Prototype](#user-content-prototype) (10%) Sunday, November 13 @ 11:59pm Pacific.
   - [Preliminary evaluation](#user-content-preliminary-evaluation) (10%) Sunday, November 20 @ 11:59pm Pacific.
@@ -54,7 +54,7 @@ total project each milestone is worth.
     Pacific.
   - [Demo / Presentation](#user-content-demo--presentation) (10%) Wednesday, December 14, 2–5pm Pacific.
 
-## Project repositories 
+## Project repositories
 *Create these by Sunday, October 30 @ 11:59pm Pacific. (5%)*
 
 Your project will live in a single repository. The code will, of course,
@@ -63,11 +63,11 @@ and milestones) will be in the repository's wiki. To set up your repository
 for the project, do the following **before the Sunday deadline** (more details
 about some of the steps appear below):
 
-   1. Create a repository in your own account  (see details below). Be sure to create it with a 
+   1. Create a repository in your own account  (see details below). Be sure to create it with a
    `README.md` file.
    1. Replace the repository's wiki with a pre-populated wiki that contains
    all the course-related documents (see instructions, below).
-   1. Add a link to your repository on the 
+   1. Add a link to your repository on the
    [CS 111 wiki page for projects][CS111-projects]
    1. Configure your repository so that your critique partners and Prof. Ben
    have access to it. These collaborators should be able to see all your code
@@ -75,21 +75,21 @@ about some of the steps appear below):
 
 ### Creating your repository
 
-This repository contains the implementation for your language, including 
-the project's code, documentation, sample programs, etc. Your repository should 
-always have an up-to-date `README.md` file that describes how to run the sample 
+This repository contains the implementation for your language, including
+the project's code, documentation, sample programs, etc. Your repository should
+always have an up-to-date `README.md` file that describes how to run the sample
 programs in the DSL.
 
 _Note: At first, you may not be able to execute programs in the DSL. In that case, the
-`README.md` file can just point people to any existing example programs, 
-or documentation, or whatever you think will be most useful for your critique 
+`README.md` file can just point people to any existing example programs,
+or documentation, or whatever you think will be most useful for your critique
 partners._
 
-If you're working on a team, you might want to create a GitHub organization for 
+If you're working on a team, you might want to create a GitHub organization for
 the project and fork to that project. Alternatively, one of the team members can
 volunteer their personal repository to host the project.
 
-### Adding the project wiki to your repository  
+### Adding the project wiki to your repository
 
 To add the project wiki to your repository, first clone the wiki for your
 project to a location on your computer (e.g., the directory that you've been
@@ -101,7 +101,7 @@ git clone https://github.com/<username>/<repo>.wiki.git
 ```
 
 Next, edit the wiki to remove the default home page, then commit that change
-to your GitHub wiki. Here are the commands to do so on a Unix-like machine 
+to your GitHub wiki. Here are the commands to do so on a Unix-like machine
 (including Macs):
 
 ```
@@ -116,7 +116,7 @@ Next, merge the provided wiki with your project's wiki:
 ```
 git remote add course https://github.com/hmc-cs111-fall2016/project.wiki.git
 git pull course master
-```  
+```
 
 At this point, you'll probably be prompted to edit a merge message. You should
 be able to use the default message, then save and close the text editor.
@@ -139,12 +139,12 @@ To add your critique partners and Prof. Ben to your repository:
    1. Your collaborators should receive an email invitation. Once they accept
    the invitation, they should be able to edit the wiki.
 
-## Critiques 
+## Critiques
 *Every Tuesday @ 11:59pm Pacific, starting Tuesday, November 1. (10%)*
 
 Each week, you will critique a project in your critique group. I will
 often post critique prompts, and the project you're critiquing may also have
-some questions they'd like your help with. 
+some questions they'd like your help with.
 _Note: We will often use Monday's class to get started on critiques._
 
 Your job as a critic is to help make the project as good as it can be. Is there
@@ -155,10 +155,10 @@ implementation?
 
 Provide your critique on the appropriate page in the other project's wiki.
 
-## Design notebook 
+## Design notebook
 *Every Sunday @ 11:59pm Pacific, starting Sunday, November 6. (10%)*
 
-Everyone will keep an _individual_ design notebook. The notebook serves three 
+Everyone will keep an _individual_ design notebook. The notebook serves three
 purposes:
    + It's the main way that you communicate with your critique partners. Each
    week, your partner will read your notebook entry before writing their
@@ -170,12 +170,12 @@ much progress you made in a given week. The expectation is that each person will
 spend about nine hours a week on their project (including 2½ hours of in-class
 studio and critique time).
 
-Your notebook should document your design process over the course of the project: 
+Your notebook should document your design process over the course of the project:
 important design decisions,
 changes to previous decisions, open questions, exciting milestones, preliminary
 results, etc. Feel free to include images (e.g., a sketch of the design or a
 screenshot of a running program), links to code, and any other resources that
-you think will help clearly convey your design process. 
+you think will help clearly convey your design process.
 
 The entry for each week should address the following questions:
 
@@ -194,17 +194,17 @@ The entry for each week should address the following questions:
   - How much time did you spend on the project this week? If you're working in a
     team, how did you share the labor?
 
-Be sure to update the notebook each week before Sunday at 11:59pm. A thoughtful, 
-clear entry each week is good for your project, good for your grade, and 
-provides excellent material for your critique partners and your final 
-deliverables.  
+Be sure to update the notebook each week before Sunday at 11:59pm. A thoughtful,
+clear entry each week is good for your project, good for your grade, and
+provides excellent material for your critique partners and your final
+deliverables.
 
 _(Note: if you're working in a team, you'll need to duplicate the notebook wiki
 pages in your project repository, so that each member of the team has their own
 notebook. You should rename the wiki pages, to make it clear whose notebook is
 whose.)_
 
-## Project description and plan 
+## Project description and plan
 *Sunday, October 30 @ 11:59pm Pacific. (5%)*
 
 This document is for you to collect and clearly convey the goals of your project
@@ -216,8 +216,8 @@ on the wiki. It should address the following issues.
 **Motivation:** Why is this project useful or interesting, what problem are you trying to
     address, and why is a DSL an appropriate solution?
 
-**Language domain:** What is the domain that this language addresses, and why is the domain useful? 
-    Who will benefit from this language? Are there any other DSLs for this 
+**Language domain:** What is the domain that this language addresses, and why is the domain useful?
+    Who will benefit from this language? Are there any other DSLs for this
     domain? If so, what are they, and how might they influence your language
     design and implementation?
 
@@ -225,7 +225,7 @@ on the wiki. It should address the following issues.
     What constitutes a program in your language? What happens when a program
     runs? What kinds of input might a program take, and what kinds of output
     might it produce? Are there data or control structures that you know will be
-    useful? What kinds of things might go wrong in a program in this domain 
+    useful? What kinds of things might go wrong in a program in this domain
     (e.g., syntax errors, compile-time errors, run-time errors)? How might you
     design your language to prevent such errors or to clearly communicate the
     results of errors to the user?
@@ -238,9 +238,9 @@ It should answer the following questions.
     *design*? What tools or practices will you use to ensure that your language
     *implementation* is of high quality?
 
-**Implementation plan:** How much time do you think you'll need for the various components of your language 
-    (e.g., finding a host language, implementing the semantics, the parser, 
-    tools, etc)? Provide a brief schedule (e.g., with a deliverable every week) 
+**Implementation plan:** How much time do you think you'll need for the various components of your language
+    (e.g., finding a host language, implementing the semantics, the parser,
+    tools, etc)? Provide a brief schedule (e.g., with a deliverable every week)
     for your project.
 
 **Contingency plan:** What obstacles (technical and logistical) might you
@@ -251,13 +251,13 @@ It should answer the following questions.
     divide the labor? *Note: Each team member must work on every aspect
     of the project, including design, implementation, evaluation, and
     documentation.*
-    
-## Language design and implementation overview 
+
+## Language design and implementation overview
 
 *Sunday, November 6 @ 11:59pm Pacific. (10%)*
 
 This overview is a chance to reflect and get feedback on the important design
-and implementation decisions you've made so far. 
+and implementation decisions you've made so far.
 
 Place your overview in the appropriate [[wiki page|Design-and-Implementation]].
 It should address the following topics:
@@ -287,18 +287,18 @@ original design*:
     describe what happens when a specific program in your DSL executes. Note
     that you *shouldn't* describe the syntax of the program. Rather you should
     describe some canonical examples that help someone else understand the kinds
-    of things that your DSL will eventually be able to do. 
+    of things that your DSL will eventually be able to do.
 
-_Note:_ You can describe the computations in the wiki page for language design 
-itself, or put them in  separate files (e.g., as code in the repository), with 
-links from the design page to the files. 
+_Note:_ You can describe the computations in the wiki page for language design
+itself, or put them in  separate files (e.g., as code in the repository), with
+links from the design page to the files.
 
 **Language implementation.** Give a high-level overview of the implementation
 decisions you've made, including:
 
 - Your choice of an internal vs. external implementation and how and why you
   made that choice.
-- Your choice of a host language and how and why you made that choice. 
+- Your choice of a host language and how and why you made that choice.
 - Any significant syntax design decisions you've made and the reasons for those
   decisions.
 - An overview of the architecture of your system.
@@ -309,15 +309,15 @@ decisions you've made, including:
 
 Have a preliminary version of your language by this time. The prototype can be
 paper-based, in part or in full; although you should probably have a good
-portion of code written by this point. We'll do critiques / code review of the 
+portion of code written by this point. We'll do critiques / code review of the
 prototypes in class this coming week.
 
-## Preliminary evaluation 
+## Preliminary evaluation
 
 *Sunday, November 20 @ 11:59pm Pacific. (10%)*
 
 Provide some analysis of the work you've done so far. Place your evaluation in
-the appropriate [[wiki page|Preliminary-evaluation]]. 
+the appropriate [[wiki page|Preliminary-evaluation]].
 Be sure to address the following issues:
 
 -   Describe what you've done to evaluate your design. Have you tried it out
@@ -338,7 +338,7 @@ Be sure to address the following issues:
 -   If you worked as a pair, describe how you have divided your labor and
     whether that division has worked well.
 
-## Final product 
+## Final product
 *Friday, December 9 @ 11:59pm Pacific. (15%)*
 
 Commit all the materials for your language, along with a few sample programs. Be
@@ -348,7 +348,7 @@ your DSL. Your code should follow good practices. In particular, it should be
 well-architected (i.e., modular), well-tested, and well-documented.
 
 
-## Final write-up 
+## Final write-up
 *Friday, December 9 @ 11:59pm Pacific. (15%)*
 
 Your write-up should describe your domain, your language, and your
@@ -363,7 +363,7 @@ sufficient.
 (i.e., how could domain-experts use and benefit from a DSL?). What is the
 essence of your language, and why is it a good language for this domain?
 
-_Note: Your project description can serve as a good first draft 
+_Note: Your project description can serve as a good first draft
 of the introduction._
 
 
@@ -446,11 +446,11 @@ particular:
 
 Place your writeup in the appropriate [[wiki page|Final-writeup]].
 
-## Demo / Presentation 
+## Demo / Presentation
 
 *Wednesday, December 14, 2–5pm Pacific. (10%)*
 
-This is your chance to show off by giving a demo of your DSL. 
+This is your chance to show off by giving a demo of your DSL.
 In particular, we want to see:
 
 1.  Your vision of a language in this domain. Why does the domain need a
