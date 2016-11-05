@@ -1,0 +1,107 @@
+# Ideal Syntax #
+
+_This page contains my present ideal syntax for Diregex (subject to  change)_
+
+Here are examples of the syntax, using the following directory structure:
+(Imagine the current directory is `top`)
+
+```
+top
+ |---foo
+ |    |---bar1.txt
+ |    |---bar2.txt
+ |    |---bar3 (empty directory)
+ |
+ |---bendy
+ |    |---flexy
+ |    |    |---springy.txt
+
+```
+####Pattern 1:
+
+Matches every `bar` (i.e. any bar that is a descendant-or-self of root of top)
+`top//bar*`
+
+####Pattern 2:
+
+Matches a descendant of top, if it contains a text file
+`top//(_=var)/*.txt`
+
+####Pattern 3:
+
+Matches every child of `foo`, where `foo` is a sibling of `bendy`
+`(foo/_=var, bendy)`
+
+####Pattern 4:
+
+Capturing the foo and bendy folders
+`top / (foo = var1, bendy = var2) `
+
+####Pattern 5:
+
+Matches dir if it has descendants bar1 and bar2 that are siblings
+`_=dir//(bar1, bar2)`
+
+####Pattern 6:
+
+Matches dir if it has descendants foo and and flexy, not necessarily siblings
+`_=dir(//foo & //flexy)`
+
+
+##Notes
+
+Currently, I am only considering syntaxes that match and capture files.  If I
+have time, I will implement performing operations (moving, copying) on those
+matches.
+
+One issue I am facing is creating a syntax that is both readable and concise.
+Currently, I have two ideas: using a linear sequence of characters or a tree
+structure.  The first involves converting the input into a linear sequence of
+characters, as is done with normal regular expressions and Stanford's NLP tool
+Tregex.  However, this syntax can get overwhelming, as you can see in this
+(albeit complicated) example:
+```
+@SBAR < /^WH.*-([0-9]+)$/#1%index << (__=empty < (/^-NONE-/ < /^\*T\*-([0-9]+)$/#1%index))
+```
+(On their website, "will match only such that the WH- node under the SBAR is
+coindexed with the trace node that gets the name empty.").
+
+In addition, XPATH (used for selecting nodes in an HTML document, also in a tree
+format), uses a smaller, more relevant subset of commands.  In particular, `//`
+represents "descendant-or-self", `..` is parent, "child" is implied, and all
+other commands (sibling, ancestor, etc) must be specified with a word descriptor.
+
+Another option would be to use a tree-structure.  This would allow the user to
+type the directory system in a more intuitive way, and groupings could be
+specified by newlines instead of annoying parenthesis.  However, I intend for
+this to be a command-line tool, so enforcing newlines might be unwise.
+
+Here are examples of the tree syntax, for the corresponding examples above
+Pattern 1:
+```
+top
+  -> bar*
+```
+
+Pattern 2:
+```
+top
+  -> _ = var
+    *.txt
+```
+
+Pattern 3:
+```
+_
+  foo
+    _ = var
+  bendy
+```
+
+Pattern 4:
+```
+top
+  foo = var1
+  bar = var2
+```
+
