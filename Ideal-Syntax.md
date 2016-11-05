@@ -42,9 +42,14 @@ Matches mydir if it has descendants bar1 and bar2 that are siblings
 
 ####Pattern 6:
 
-Matches dir if it has descendants foo and and flexy, not necessarily siblings
+Matches mydir if it has descendants foo and and flexy, not necessarily siblings
 `_=mydir(//foo & //flexy)`
 
+#### Pattern 7:
+
+Matches mydir if it is the ancestor of bar and the sibling of something
+that is the ancestor of springy.  Also extracts the sibling.
+`_=mydir(//bar* & ~_=sib//springy)`
 
 ##Notes
 
