@@ -60,20 +60,54 @@ Right now, I don't provide any tool support (e.g. error-checking, development
 environments), and I don't plan to unless I finish everything else and still
 have enough time.
 
-There are no languages that I found directly in this domain.  However, XPATH
-and Tregex both involve matching patterns against trees.  My language will be
-much smaller than either of these, since the domain of directories seems more
-limited than the domain of parsed natural language trees, which is what Tregex
-uses.  In Tregex, there are many symbols indicating the immediate left sibling,
-a distance right sibling, an ancestor, etc, many of which I will not need for
-the purposes of a file system.  I adopted a similar syntax to XPATH and Tregex,
-but my hope is that the syntax will never get too formidable since the
-expressions themselves might not be as complicated as in these other languages.
-
-
-
+There are no languages that I found directly in this domain.  However, XPATH and
+Tregex both involve matching patterns against trees.  My language will be much
+smaller than either of these, since the domain of directories seems more limited
+than the domain of parsed natural language trees, which is what Tregex uses.  In
+Tregex, there are many symbols indicating the immediate left sibling, a distance
+right sibling, an ancestor, etc, many of which I will not need for the purposes
+of a file system.  I adopted a similar syntax to XPATH and Tregex, but my hope
+is that the syntax will never get too formidable since the expressions
+themselves might not be as complicated as in these other languages.
 
 
 ## Example computations
 
+Many examples of sample computations can be found in [[Ideal Syntax |Ideal-Syntax.md]]
+Here is one additional example:
+```_=mydir/(([A-z-]=fname).cpp ~ ($fname).hpp)```
+Should return a directory mydir that contains a foo.cpp and foo.hpp (or any
+other set of .cpp and .hpp files with the same names).  I am still working on
+syntax for this, since the two `=` have different meanings, which is confusing.
+
 ## Language implementation
+
+I have decided to use an external DSL.  The primary motivation was that when we
+implemented regular expressions as an internal DSL in Scala, there was lots of
+extra syntax that we had to include, including quotes and parentheses.  I much
+prefer other external implementations of regex.  An external DSL will also be
+easier to implement, since I will be able to parse the file into an abstract
+syntax without having to worry about implicit conversions, which proved
+challenging in Piconot.
+
+I chose to implement my DSL in Python 3 for a few reasons.  First of all,
+Python is known to have good libraries for navigating through directories,
+including an `os.walk` method that traverse a file system.  Also, Python is
+free and commonly used on all operating systems--at one point I was considering
+bash, but that would have made this language much less extensible.  Also, Python
+is so widely used that there exist tools for the other tasks involved, like
+parsing and creating the intermediate representation.  Also, I chose Python
+because I am marginally familiar with it from introduction CS courses, but I
+hope to become more experienced through this project.
+
+I have made some syntax decisions recently, especially the choice to use a
+linear sequence of characters instead of trees on newlines.  My thought process
+was described in [[Ideal Syntax|Ideal-Syntax.md]].
+
+I plan on using a similar architecture to what we have done in passed
+assignments.  I will have separate files for the parser, the intermediate
+representation, and the semantics.  Each element of the intermediate
+representation will be an abstract class, with base classes that mimic Scala's
+case classes.  I also planning on having a test folder, which contains tests for
+the parser and the semantics.  To test the semantics, I will have to create a
+mock directory system to perform the tests on.
