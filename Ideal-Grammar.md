@@ -11,17 +11,21 @@ same level.  But they're not.
 ```
 <program> : <tree-pattern>
 
-<tree-pattern> : <item> <relation>
+<tree-pattern> : <item> <expression>
                | <item>
 
-<relation> : <relation-op> <tree-pattern>
-           | (<relation> & <relation>)
-           | (<relation> | <relation>)
+<expression> : <relation>
+             | (<relation> & <relation>)
+             | (<relation> | <relation>)
 Note: make unambiguous and encode precedence
+
+<relation> : <relation-op> <tree-pattern>
 
 <relation-op> : / | // | /<n>/ | ~
 -- child, descendent-or-self, nth descendent, sibling
+-- nth descendant is ambiguous if you have a directory that is just a number
 
+-- an item in a directory, either a file or a dir
 <item> : <descriptor>
        | <descriptor> = <var>
 
@@ -34,5 +38,5 @@ Note: make unambiguous and encode precedence
                 | normal regex pattern =<var>
                 | $<var>
 
-<capture-var> : [A-z][A-z0-9_]*
+<var> : [A-z][A-z0-9_]*
 ```
