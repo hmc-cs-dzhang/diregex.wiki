@@ -19,37 +19,49 @@ top
 
 Matches every `bar` (i.e. any bar that is a descendant-or-self of root of top)
 `top//bar*`
+OR
+`top/<bar*`
 
 #### Pattern 2:
 
 Matches a descendant of top, if it contains a text file
 `top//_=var/*.txt`
-
+OR
+`top/<_=var/*.txt`
 #### Pattern 3:
 
 Matches every child of `foo`, where `foo` is a sibling of `bendy`
 `foo(/_=var & ~bendy)`
+OR
+`foo/_=var, bendy`
 
 #### Pattern 4:
 
 Capturing the foo and bendy folders, where foo and bendy are siblings
 `top / (foo = var1 ~ bendy = var2) `
+OR
+`top/(foo=var1, bendy=var2)`
 
 #### Pattern 5:
 
 Matches mydir if it has descendants bar1 and bar2 that are siblings
-`_=mydir//(bar1 ~ bar2)`
+`_=mydir//_/(bar1 ~ bar2)`
+OR
+`_=mydir/<_/(bar1, bar2)`
 
 #### Pattern 6:
 
 Matches mydir if it has descendants foo and and flexy, not necessarily siblings
 `_=mydir(//foo & //flexy)`
-
+OR
+`_=mydir/(<foo, <flexy)`
 #### Pattern 7:
 
 Matches mydir if it is the ancestor of bar and the sibling of something
 that is the ancestor of springy.  Also extracts the sibling.
 `_=mydir(//bar* & ~_=sib//springy)`
+OR
+`_=mydir/<bar, _=sib/<springy*`
 
 ##Notes
 
