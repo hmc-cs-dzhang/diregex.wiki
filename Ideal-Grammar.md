@@ -1,5 +1,6 @@
 _This page contains my ideal grammar, corresponding to my [[ideal syntax|ideal-syntax]]_
 
+
 This is just the grammar for the matching and extracting of dirs/files.
 Operations with the files (e.g. mv, cp) are not yet supported.
 I am hesitant about this grammar because it doesn't directly

@@ -55,13 +55,19 @@ Matches mydir if it has descendants foo and and flexy, not necessarily siblings
 `_=mydir(//foo & //flexy)`
 OR
 `_=mydir/(<foo, <flexy)`
+
+mydir/foo, flexy
+mydir/(foo, flexy)
 #### Pattern 7:
 
 Matches mydir if it is the ancestor of bar and the sibling of something
 that is the ancestor of springy.  Also extracts the sibling.
-`_=mydir(//bar* & ~_=sib//springy)`
+`_=mydir(//bar* & ~_=var2//springy)`
 OR
 `_=mydir/<bar, _=sib/<springy*`
+
+`_//(mydir/<bar, _/<springy*)`
+`_//(mydir (w/ <springy*)/<bar)`
 
 ##Notes
 
