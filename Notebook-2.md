@@ -41,6 +41,10 @@ match children soon.  I also want to match languages lists of tree-patterns
 soon, as those one of the key parts that makes my language distinct from
 `find`.
 
+**UPDATE:** I just figured out how to implement lists, so now you can do a
+pattern like `match('"parent"/("ch[a-z0-9]*"=c1, "[a-z0-9]*"=c2)')` (see
+proto.py).  I also changed it to display the whole pathname.
+
 ## Questions
 
 One question I have is how to distinguish tokens.  I have two different types of
