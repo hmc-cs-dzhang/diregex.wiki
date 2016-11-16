@@ -25,11 +25,8 @@ Pattern 2:
 See my comments for Pattern 2 about using // versus /<. Also, I mentioned this above, but is there any particular reason you use top//_=var/*.txt OR top/<_=var/*.txt INSTEAD OF any of the following? 
 + top//var=_/*.txt
 + top/<var=_/*.txt
-+ top//var/*.txt
-+ top/<var/*.txt
-
-
-Pattern 3:
++ var = top//var/*.txt
++ var = top/<var/*.txt
 
 
 
