@@ -18,56 +18,56 @@ top
 #### Pattern 1:
 
 Matches every `bar` (i.e. any bar that is a descendant-or-self of root of top)
-`top//bar*`
-OR
-`top/<bar*`
+`top/**/bar*`
 
 #### Pattern 2:
 
 Matches a descendant of top, if it contains a text file
-`top//_=var/*.txt`
-OR
-`top/<_=var/*.txt`
+`top/**/*=var/*.txt`
 #### Pattern 3:
 
 Matches every child of `foo`, where `foo` is a sibling of `bendy`
-`foo(/_=var & ~bendy)`
-OR
-`foo/_=var, bendy`
+`(foo/*=var, bendy)`
 
 #### Pattern 4:
 
 Capturing the foo and bendy folders, where foo and bendy are siblings
-`top / (foo = var1 ~ bendy = var2) `
-OR
 `top/(foo=var1, bendy=var2)`
 
 #### Pattern 5:
 
 Matches mydir if it has descendants bar1 and bar2 that are siblings
-`_=mydir//_/(bar1 ~ bar2)`
-OR
-`_=mydir/<_/(bar1, bar2)`
+`*=mydir/**/(bar1, bar2)`
 
 #### Pattern 6:
 
 Matches mydir if it has descendants foo and and flexy, not necessarily siblings
-`_=mydir(//foo & //flexy)`
-OR
-`_=mydir/(<foo, <flexy)`
+`*=mydir/(**/foo, **/flexy)`
 
-mydir/foo, flexy
-mydir/(foo, flexy)
 #### Pattern 7:
 
 Matches mydir if it is the ancestor of bar and the sibling of something
 that is the ancestor of springy.  Also extracts the sibling.
-`_=mydir(//bar* & ~_=var2//springy)`
-OR
-`_=mydir/<bar, _=sib/<springy*`
+`(*=mydir/**/bar, *=sib/**/springy)`
 
-`_//(mydir/<bar, _/<springy*)`
-`_//(mydir (w/ <springy*)/<bar)`
+#### Pattern 8:
+
+Rename all .h's to .hpp's
+`(*).h=file mv $file \1.hpp`
+
+#### Pattern 9:
+
+Move anything that has "test" to a new test folder
+`mkdir test` -> not part of my language :)
+`src/*test*=testfile mv $testfile test`
+
+#### Pattern 10:
+
+Given * and *_test, move them to their own folder
+`(src/(*).cpp=foo, test/[\1]_test.cpp=foo_test)`
+`mkdir \1`
+`mv $foo $foo_test \1`
+
 
 ##Notes
 
