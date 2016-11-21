@@ -53,20 +53,20 @@ that is the ancestor of springy.  Also extracts the sibling.
 #### Pattern 8:
 
 Rename all .h's to .hpp's
-`(*).h=file mv $file \1.hpp`
+`<*>.h=file mv {file} \1.hpp`
 
 #### Pattern 9:
 
 Move anything that has "test" to a new test folder
 `mkdir test` -> not part of my language :)
-`src/*test*=testfile mv $testfile test`
+`src/*test*=testfile mv {testfile} test`
 
 #### Pattern 10:
 
 Given * and *_test, move them to their own folder
-`(src/(*).cpp=foo, test/[\1]_test.cpp=foo_test)`
+`(src/<*>.cpp=foo, test/\1_test.cpp=foo_test)`
 `mkdir \1`
-`mv $foo $foo_test \1`
+`mv {foo} {foo_test} \1`
 
 
 ##Notes
