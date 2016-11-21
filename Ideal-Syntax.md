@@ -63,7 +63,7 @@ Move anything that has "test" to a new test folder
 
 #### Pattern 10:
 
-Given * and *_test, move them to their own folder
+Given `*` and `*_test`, move them to their own folder
 `(src/<*>.cpp=foo, test/\1_test.cpp=foo_test)`
 `mkdir \1`
 `mv {foo} {foo_test} \1`
