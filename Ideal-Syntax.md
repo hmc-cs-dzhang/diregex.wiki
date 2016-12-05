@@ -1,5 +1,7 @@
 _This page contains my present ideal syntax for Diregex (subject to  change)_
 
+## Syntax for _Matching_ Trees
+
 Here are examples of the syntax, using the following directory structure:
 (Imagine the current directory is `top`)
 
@@ -53,21 +55,124 @@ that is the ancestor of springy.  Also extracts the sibling.
 #### Pattern 8:
 
 Rename all .h's to .hpp's
-`<*>.h=file mv {file} \1.hpp`
+`<*>.h=file`
+`mv {file} \1.hpp`
+
+(Experimental syntax)
+`<*>.h=file`
+`{file=\1.hpp}`
 
 #### Pattern 9:
 
 Move anything that has "test" to a new test folder
-`mkdir test` -> not part of my language :)
-`src/*test*=testfile mv {testfile} test`
+```
+mkdir test -> not part of my language :)
+src/*test*=testfile
+mv {testfile} test
+```
+(experimental syntax)
+```
+mkdir test
+src/*test*=^testfile
+test/{testfile}
+```
 
 #### Pattern 10:
 
 Given `*` and `*_test`, move them to their own folder
-`(src/<*>.cpp=foo, test/\1_test.cpp=foo_test)`
-`mkdir \1`
-`mv {foo} {foo_test} \1`
+```
+(src/<*>.cpp=foo, test/\1_test.cpp=foo_test)
+mkdir \1
+mv {foo} {foo_test} \1
+```
+(experimental syntax)
+```
+(src/<pat:*>.cpp=foo, test/\pat_test.cpp=foo_test)
+<pat>/({foo}, {foo_test})
+```
 
+## Syntax for _Specifying_ Trees
+
+`src/(foo, bar)`
+
+will make
+```
+src
+    foo
+    bar
+```
+
+`project/(main/(header, src), test)`
+
+will make
+
+```
+project
+    main
+        header
+        src
+    test
+
+```
+
+## Src and Dest trees
+
+#### Example 1:
+```
+match (src/srcfile=<pat:*>.cpp, test/testfile=<\pat>_test.cpp)
+dest <\pat>/({srcfile}, {testfile})
+```
+or
+```
+srcfile = <pat=*>.cpp
+testfile = <\pat>_test.cpp
+match (src/{srcfile}, test/{testfile})
+dest <\pat>/({srcfile}, {testfile})
+```
+converts
+```
+src
+    foo.cpp
+    bar.cpp
+test
+    foo_test.cpp
+    bar_test.cpp
+```
+to
+```
+src
+test
+foo
+    foo.cpp
+    foo_test.cpp
+bar
+    bar.cpp
+    bar_test.cpp
+```
+
+#### Example 2:
+```
+siblings = (srcfile=<pat=*>.cpp, testfile=<\pat>_test.cpp)
+match foo/{siblings}
+dest (src/{srcfile}, test/{testfile})
+```
+should move
+```
+foo
+    hi.cpp
+    hi_test.cpp
+    hey.cpp
+    hey_test.cpp
+```
+to
+```
+src
+    hi.cpp
+    hey.cpp
+test
+    hi_test.cpp
+    hey_test.cpp
+```
 
 ##Notes
 
