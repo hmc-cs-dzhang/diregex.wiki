@@ -5,9 +5,13 @@ Hi Daniel! AMAZING work on the DSL -- I was so delighted to see your demo during
 I particularly like the design decision about variable declarations. 
 
 ```srcfile = <pat=*>.cpp```
+
 ```testfile = <\pat>_test.cpp```
+
 ```match (src/{srcfile}, test/{testfile})```
+
 ```dest <\pat>/({srcfile}, {testfile})```
+
 
 is much more readable and better reflects code structure that I think people are used to. However, I'm not sure the ```{ }``` brackets are necessary. My first reaction is that you'd want to distinguish declared variables from other items in the directory structure, such as ```src``` and ```bin```. Is this correct? If so, please ignore this comment :) 
 
