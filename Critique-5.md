@@ -4,10 +4,10 @@ Hi Daniel! AMAZING work on the DSL -- I was so delighted to see your demo during
 
 I particularly like the design decision about variable declarations. 
 
-> srcfile = <pat=*>.cpp
-> testfile = <\pat>_test.cpp
-> match (src/{srcfile}, test/{testfile})
-> dest <\pat>/({srcfile}, {testfile})
+```srcfile = <pat=*>.cpp```
+```testfile = <\pat>_test.cpp```
+```match (src/{srcfile}, test/{testfile})```
+```dest <\pat>/({srcfile}, {testfile})```
 
 is much more readable and better reflects code structure that I think people are used to. However, I'm not sure the ```{ }``` brackets are necessary. My first reaction is that you'd want to distinguish declared variables from other items in the directory structure, such as ```src``` and ```bin```. Is this correct? If so, please ignore this comment :) 
 
@@ -21,7 +21,7 @@ You mentioned the following features you could implement:
 
 I don't know much about the 2nd and 3rd features. As for the first feature, I don't know how difficult it would be to implement this feature. But given the syntax you already have, this is how I, as a user, would want to specify renaming a file:
 
-> new new_name = src/file_name
+```new new_name = src/file_name```
 
 where ```new``` is some kind of key word that is used specifically in the context of creating new names for files. This would require you to include some kind of error message when the user uses the word ```new``` in some other context.
 
