@@ -18,8 +18,8 @@ globs.
 The programs in my language consist of some sort of matching pattern and a
 resulting destination tree.  It is closest to a data interpreter, since the user
 specifies two trees, and the program determines how to convert from one to the
-other.  Currently, users have the option of running the program from a file or
-entering the text in on the command line.  There are two main constructs, a
+other.  Currently, users must run the program from a file, though I would like
+to add a command line option in the future.  There are two main constructs, a
 match (which is either a `match` or a `matchname`) and a destination (written
 with the keyword `dest`).  A match is specified by a tree-regular expression
 pattern, using the syntax that I created based off of globs.  Users can write
@@ -73,6 +73,12 @@ do any other operation, but still wanted to take advantage of the more specific
 matcher, they could perform a match, and it would then loop through and perform
 the commands escaped by a bang.  Users can refer back to variables and patterns
 previously declared in the matching tree.
+
+In my main program `diregex`, I catch all errors that could arise from different
+parts of the language.  I then print the error message and call `sys.exit()`.
+Throughout the program, I throw many different types of errors.  Such errors
+include unnamed variables, unnamed patterns, and parse errors (unfortunately,
+it was difficult to provide useful error messages with parser combinators).
 
 There are three main data types in my languages.  The simplest one is a pattern.
  Patterns are created by with the syntax `<name=...>`, where `name` is the name
